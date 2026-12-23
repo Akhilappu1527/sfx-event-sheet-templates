@@ -21,6 +21,17 @@ transition is left to chance.
 Worked example: [30 second poster film](examples/30s-poster-film.md).
 Companion to [cinematic-poster-video-editing](https://github.com/Akhilappu1527/cinematic-poster-video-editing).
 
+## Verify your export
+
+Install the checker dependency and run the quality gates:
+
+```bash
+pip install -r requirements.txt
+poster-check export.mp4 --loudness --motion
+```
+
+Details: [docs/using-poster-check.md](docs/using-poster-check.md).
+
 ## Licence
 
 MIT.

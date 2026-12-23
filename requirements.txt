@@ -1,0 +1,1 @@
+cinematic-poster-checker @ git+https://github.com/Akhilappu1527/cinematic-poster-video-editing.git@v0.1.0
