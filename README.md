@@ -9,6 +9,7 @@ transition is left to chance.
 - [Basic event sheet](templates/basic-event-sheet.md) - time, action, sound, level
 - [Poster film sheet](templates/poster-film-sheet.md) - 15 to 30 second poster edits
 - [Product launch sheet](templates/product-launch-sheet.md) - timed cues for a 20 second launch film
+- [Product launch / tech reveal sheet](templates/product-launch-reveal-sheet.md) - 40 second reveal with silence-before-reveal cue
 - [Talking-head sheet](templates/talking-head-sheet.md) - captions, pops, whooshes
 
 ## Core rules
